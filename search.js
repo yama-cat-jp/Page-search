@@ -35,7 +35,7 @@ const allSitePages = [
   {
     title: "⛏ cogie0806マイクラwiki",
     description: "マイクラの解説やアップデート情報、オリジナルリソースパックの配布ページです。",
-    url: "https://cogie0806.github.io/minecraft-wiki/",
+    url: "https://cogie0806.github.io/gamewiki/minecraft/",
     keywords: "マイクラ minecraft wiki リソースパック アップデート"
   },
   {
