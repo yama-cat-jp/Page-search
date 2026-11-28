@@ -76,21 +76,7 @@ const allSitePages = [
   }
 ];
 
-// ==========================================
-// 今開いている親ページ（ホームなど）を自動除外する対策
-// ==========================================
-let currentParentUrl = "";
-try {
-  currentParentUrl = window.top.location.href;
-} catch (e) {
-  currentParentUrl = document.referrer;
-}
 
-const sitePages = allSitePages.filter(page => {
-  const normalizedCurrent = currentParentUrl.replace(/\/$/, "");
-  const normalizedTarget = page.url.replace(/\/$/, "");
-  return normalizedCurrent !== normalizedTarget;
-});
 
 // ==========================================
 // 検索の仕組み
